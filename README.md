@@ -29,7 +29,9 @@ Utilizo este GitHub para compartilhar meus projetos, estudos e minha evolução 
 
 Aqui estão alguns dos projetos que venho desenvolvendo durante meus estudos e por iniciativa própria.
 
-*(Em breve, novos projetos serão adicionados.)*
+(https://github.com/m4thh3us-netizen/lojafacil
+https://github.com/m4thh3us-netizen/orbita-sistema-solar
+https://github.com/m4thh3us-netizen/Korp_Teste_Matheus)
 
 ### Contato
 

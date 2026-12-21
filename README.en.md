@@ -1,32 +1,37 @@
-\<h1 align="center">Matheus Lopes\</h1>
+<h1 align="center">Matheus Lopes</h1>
 
-\<p align="center">   Estudante de Engenharia de Software | Backend Developer \</p>
+<p align="center">
+  Software Engineering Student | Backend Developer
+</p>
 
-\<p align="center">   \<a href="./README.md">🇧🇷 Português\</a> |   \<a href="./README.en.md">🇺🇸 English\</a> \</p>
+<p align="center">
+  <a href="./README.md">🇧🇷 Português</a> |
+  <a href="./README.en.md">🇺🇸 English</a>
+</p>
 
 ---
 
-### Sobre mim
+### About Me
 
-Sou estudante de Engenharia de Software e tenho interesse em desenvolvimento Backend.
+I'm a Software Engineering student interested in Backend Development.
 
-Atualmente, estou aprofundando meus conhecimentos em Java, Spring Boot, banco de dados e desenvolvimento de APIs REST.
+I'm currently improving my knowledge of Java, Spring Boot, databases, and REST API development.
 
-Utilizo este GitHub para compartilhar meus projetos, estudos e minha evolução na programação.
+I use this GitHub profile to share my projects, studies, and progress as a developer.
 
-### Tecnologias
+### Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,js,ts,mysql,oracle,docker,git,github,linux](https://skillicons.dev/icons?i=java,spring,python,js,ts,mysql,oracle,docker,git,github,linux)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,mysql,oracle,docker,git,github,linux" />
+</p>
 
-### Projetos
+### Projects
 
-Aqui estão alguns dos projetos que venho desenvolvendo durante meus estudos e por iniciativa própria.
+Here you'll find some of the projects I've been working on during my studies and personal learning journey.
 
-*(Em breve, novos projetos serão adicionados.)*
+*More projects coming soon.*
 
-### Contato
+### Contact
 
-- LinkedIn: [Meu perfil](https://www.linkedin.com/)
-- Email: SEU-EMAIL
+- LinkedIn: []([https://www.linkedin.com/in/matheus-lopes-spindola-a66649370/)
+- Email: m4thh3us@gmail.com

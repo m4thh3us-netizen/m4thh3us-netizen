@@ -33,5 +33,5 @@ Aqui estão alguns dos projetos que venho desenvolvendo durante meus estudos e p
 
 ### Contato
 
-- LinkedIn: [Meu perfil](https://www.linkedin.com/)
-- Email: SEU-EMAIL
+- LinkedIn: [](https://www.linkedin.com/in/matheus-lopes-spindola-a66649370/)
+- Email: m4thh3us@gmail.com

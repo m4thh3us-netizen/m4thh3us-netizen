@@ -29,7 +29,9 @@ I use this GitHub profile to share my projects, studies, and progress as a devel
 
 Here you'll find some of the projects I've been working on during my studies and personal learning journey.
 
-*More projects coming soon.*
+(https://github.com/m4thh3us-netizen/lojafacil
+https://github.com/m4thh3us-netizen/orbita-sistema-solar
+https://github.com/m4thh3us-netizen/Korp_Teste_Matheus)
 
 ### Contact
 
